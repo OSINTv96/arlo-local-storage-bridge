@@ -1,0 +1,3 @@
+{"payload":{"url":"https://myapi.arlo.com/hmsweb/users/device/ratls/token/ARLO_HUB_ID","headers":{"Authorization":"Bearer REDACTED","Auth-Version":"2","Accept":"application/json","User-Agent":"example"},"body":""}}
+{"payload":{"url":"https://myapi.arlo.com/hmsweb/users/devices/notify/ARLO_HUB_ID","headers":{"Authorization":"Bearer REDACTED","Auth-Version":"2","Content-Type":"application/json","User-Agent":"example"},"body":"{\"action\":\"get\",\"resource\":\"storage\",\"to\":\"ARLO_HUB_ID\",\"transId\":\"example\"}"}}
+

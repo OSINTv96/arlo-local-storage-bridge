@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.example.arlo-local-storage-bridge</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/usr/bin/python3</string>
+    <string>/path/to/arlo-local-storage-bridge/scripts/arlo_local_storage_poller.py</string>
+    <string>--config</string>
+    <string>/path/to/arlo-local-storage-bridge/config.json</string>
+    <string>--state-path</string>
+    <string>/path/to/arlo-local-storage-bridge/state/poller.json</string>
+    <string>--status-path</string>
+    <string>/path/to/arlo-local-storage-bridge/runtime/status.json</string>
+    <string>--log-path</string>
+    <string>/path/to/arlo-local-storage-bridge/logs/poller.jsonl</string>
+    <string>--interval-seconds</string>
+    <string>10</string>
+  </array>
+
+  <key>WorkingDirectory</key>
+  <string>/path/to/arlo-local-storage-bridge</string>
+
+  <key>RunAtLoad</key>
+  <true/>
+
+  <key>KeepAlive</key>
+  <true/>
+
+  <key>StandardOutPath</key>
+  <string>/path/to/arlo-local-storage-bridge/logs/launchd.out.log</string>
+
+  <key>StandardErrorPath</key>
+  <string>/path/to/arlo-local-storage-bridge/logs/launchd.err.log</string>
+
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PYTHONUNBUFFERED</key>
+    <string>1</string>
+  </dict>
+</dict>
+</plist>
+

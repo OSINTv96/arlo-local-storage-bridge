@@ -1,0 +1,50 @@
+{
+  "inbound_dir": "/srv/security/inbound",
+  "arlo_cameras": {
+    "default_inbound_subdir": "arlo",
+    "camera_serials": {
+      "ARLO_CAMERA_SERIAL_1": {
+        "name": "Front Yard",
+        "slug": "front-yard",
+        "inbound_subdir": "arlo/front-yard",
+        "notification_eligible": true,
+        "review_only": false
+      }
+    }
+  },
+  "arlo_local_storage": {
+    "enabled": true,
+    "poll_interval_seconds": 10,
+    "cloud_open_refresh_seconds": 300,
+    "cloud_open_retry_count": 1,
+    "cloud_open_retry_delay_seconds": 15,
+    "seen_clip_max_entries": 5000,
+    "catchup_days": 2,
+    "capture_path": "/private/path/to/hmsls-capture.jsonl",
+    "cloud_template_capture_path": "/private/path/to/cloud-notify-template-capture.jsonl",
+    "client_pem_path": "/private/path/to/ratls-client.pem",
+    "download_root": "/srv/security/state/arlo-local-storage-downloads",
+    "hub_id": "ARLO_HUB_ID",
+    "hub_host": "192.0.2.10",
+    "hub_port": 19351,
+    "hub_xcloud_id": "ARLO_XCLOUD_ID",
+    "hubs": {
+      "ARLO_HUB_ID": {
+        "lan_name": "arlo-hub.local",
+        "last_seen_ip": "192.0.2.10",
+        "local_storage_port": 19351,
+        "xcloud_id": "ARLO_XCLOUD_ID"
+      }
+    },
+    "alert": {
+      "enabled": false,
+      "failure_count_threshold": 3,
+      "recipient": "",
+      "client_path": "",
+      "timeout_seconds": 120,
+      "cooldown_seconds": 3600,
+      "recovery_enabled": true
+    }
+  }
+}
+
